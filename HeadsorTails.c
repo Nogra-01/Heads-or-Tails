@@ -7,6 +7,12 @@ int main(){
     int tails = 0;
     int i;
     int HorT;
+    char name[10];
+
+    printf("Who are you?\n> ");
+    scanf("%s",name);
+    printf("Hello, %s!\n",name);
+
 
     printf("Tossing a coin...\n");
 
